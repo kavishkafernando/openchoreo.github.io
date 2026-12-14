@@ -420,7 +420,7 @@ const config: Config = {
           items: [
             {
               label: 'Self-paced courses',
-              href: 'https://training.linuxfoundation.org/?s=openchoreo&filter=resources',
+              href: 'https://training.linuxfoundation.org/?s=openriti&filter=resources',
               className: 'navbar-no-external-icon',
             },
             { label: 'Enterprise training programs', to: '/enterprise/#training' },
